@@ -17,7 +17,7 @@ rigorous, and reproducible empirical research.
 
 ## Research Interests
 
-- Applied Economics and Econometrics
+- Applied Microeconomics and Econometrics
 - Economics of Innovation and Technological Change
 - Energy and Environmental Economics
 - Transportation Economics
